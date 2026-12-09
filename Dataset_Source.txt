@@ -1,0 +1,8 @@
+Dataset Source Information - Complete this honestly before final submission.
+
+Dataset filename: RUSAD_Cleaned.csv
+Dataset source/link:
+Was it downloaded or self-collected?
+Dataset license/permission:
+Original dataset name (if applicable):
+Changes made during cleaning:
